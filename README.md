@@ -1,7 +1,7 @@
-### Hi there 👋
+### Hi there 
 
 
-🚧 Work in Progress!
+Work in Progress!
 
 Webpage: https://viswanathareddygajjala.github.io/
 
@@ -9,7 +9,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/viswa98/)
 
 Explore my research on [Google Scholar](https://scholar.google.com/citations?user=9C5TEbkAAAAJ&hl=en)
 
-Open to Collaborations 🤝
+Open to Collaborations
 
 ![](https://komarev.com/ghpvc/?username=ViswanathaReddyGajjala&color=blueviolet)
 
